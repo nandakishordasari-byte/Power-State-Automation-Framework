@@ -1,0 +1,9 @@
+{
+    "default_state": "sleep",
+    "cycles": 1,
+    "wait_before_seconds": 10,
+    "wait_after_seconds": 10,
+    "log_dir": "logs",
+    "log_file": "power_test.log",
+    "reports_dir": "reports"
+}
